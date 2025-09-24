@@ -8,8 +8,9 @@ Creating data frames using the pandas library and data wrangling. Isolating data
 
 ### CODE
 
-Import the pandas library to your code
+Import the matplot lib and pandas library to your code
 
+    import matplotlib.pyplot as plt
     import pandas as pd
 
 Read the excel file using the `pd.read_excel()` and name the data frame as `df`
